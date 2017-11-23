@@ -63,9 +63,9 @@ ICanPay支持多种支付方式，下面就来讲解如何使用
              * 2、判断Amount是否确实为该订单的实际金额（即商户订单创建时的金额），
              * 3、验证AppId是否为该商户本身。
              */
-            if (e.GatewayType == typeof(Alipay.AlipayGateway))
+            if (e.GatewayType == typeof(AlipayGateway))
             {
-                var alipayNotify = (Alipay.Notify)e.Notify;
+                var notify = (Notify)e.Notify;
             }
         }
 
