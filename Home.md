@@ -6,4 +6,4 @@
 
 ## 3. [银联(Unionpay)](https://github.com/Varorbc/ICanPay/wiki/%E9%93%B6%E8%81%94(Unionpay))
 
-# 2.如何扩展
+# 2.[如何扩展](https://github.com/Varorbc/ICanPay/wiki/%E5%A6%82%E4%BD%95%E6%89%A9%E5%B1%95)
