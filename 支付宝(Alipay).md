@@ -4,7 +4,7 @@
         {
             var gateways = new Gateways();
 
-            var alipayMerchant = new Alipay.Merchant
+            var merchant = new Merchant
             {
                  AppId = "",
                  NotifyUrl = "",
@@ -13,7 +13,7 @@
                  Privatekey = ""
              };
 
-            gateways.Add(new AlipayGateway(alipayMerchant));
+            gateways.Add(new AlipayGateway(merchant));
 
             return gateways;
         });
@@ -80,3 +80,38 @@ ICanPay支持多种支付方式，下面就来讲解如何使用
         }
 ## 3.接收支付通知
         await notify.ReceivedAsync();
+# 4.辅助接口
+## 1.查询
+        var notify = (Notify)gateway.Query(new Auxiliary
+        {
+                OutTradeNo = "订单号"
+        });
+## 2.撤销
+        var notify = (Notify)gateway.Cancel(new Auxiliary
+        {
+                OutTradeNo = "订单号"
+        });
+## 3.关闭
+        var notify = (Notify)gateway.Close(new Auxiliary
+        {
+                OutTradeNo = "订单号"
+        });
+## 4.退款
+        var notify = (Notify)gateway.Refund(new Auxiliary
+        {
+                OutTradeNo = "订单号"，
+                RefundAmount = 123,
+                OutRefundNo = "退款单号"
+        });
+## 5.退款查询
+        var notify = (Notify)gateway.RefundQuery(new Auxiliary
+        {
+                OutTradeNo = "订单号"，
+                OutRefundNo = "退款单号"
+        });
+## 6.对账单下载
+        gateway.BillDownload(new Auxiliary
+        {
+                BillType = "trade",
+                BillDate = "2017-10-31"
+        });
