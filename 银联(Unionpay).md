@@ -39,7 +39,6 @@ ICanPay支持多种支付方式，下面就来讲解如何使用
         var gateway = gateways.Get<UnionpayGateway>(GatewayTradeType.Web);
 ## 4.支付
         gateway.Payment(order);
-特殊说明：GatewayTradeType.Barcode支付方式，需要再实现PaymentSucceed和PaymentFailed事件
 # 3.异步通知
 ## 1.获取支付网关
         private readonly IGateways gateways;
@@ -60,7 +59,6 @@ ICanPay支持多种支付方式，下面就来讲解如何使用
             /* 建议添加以下校验。
              * 1、需要验证该通知数据中的OutTradeNo是否为商户系统中创建的订单号，
              * 2、判断Amount是否确实为该订单的实际金额（即商户订单创建时的金额），
-             * 3、验证AppId是否为该商户本身。
              */
             if (e.GatewayType == typeof(UnionpayGateway))
             {
