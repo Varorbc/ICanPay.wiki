@@ -101,19 +101,16 @@ ICanPay支持多种支付方式，下面就来讲解如何使用
 ## 4.退款
         var notify = (Notify)gateway.Refund(new Auxiliary
         {
-                OutTradeNo = "订单号"，
-                RefundAmount = 123,
-                OutRefundNo = "退款单号"
+                OutTradeNo = "订单号"
         });
 ## 5.退款查询
         var notify = (Notify)gateway.RefundQuery(new Auxiliary
         {
-                OutTradeNo = "订单号"，
-                OutRefundNo = "退款单号"
+                OutTradeNo = "订单号"
         });
 ## 6.对账单下载
         gateway.BillDownload(new Auxiliary
         {
-                BillType = "trade",
+                BillType = "ALL",
                 BillDate = "2017-10-31"
         });
