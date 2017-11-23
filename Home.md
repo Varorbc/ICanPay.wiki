@@ -1,1 +1,7 @@
-Welcome to the ICanPay wiki!
+# 如何使用
+
+## 1. 支付宝
+
+## 2. 微信
+
+## 3. 银联
