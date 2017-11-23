@@ -1,4 +1,4 @@
-## [Home](/Varorbc/ICanPay/wiki)
+## [Home](Home)
 
 * [如何使用](如何使用)
   * [支付宝(Alipay)](支付宝(Alipay))
