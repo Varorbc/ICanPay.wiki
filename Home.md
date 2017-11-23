@@ -1,9 +1,7 @@
-# 1.如何使用
+ICanPay是一个提供了多个支付网关支付处理的跨平台类库，使用ICanPay可以简化订单的创建、查询、退款和接收网关返回的支付通知等操作。
 
-## 1. [支付宝(Alipay)](https://github.com/Varorbc/ICanPay/wiki/%E6%94%AF%E4%BB%98%E5%AE%9D(Alipay))
+目前支持的支付网关有：支付宝(Alipay)、微信支付(Wechatpay)、银联支付(Unionpay)
 
-## 2. [微信(Wechatpay)](https://github.com/Varorbc/ICanPay/wiki/%E5%BE%AE%E4%BF%A1(Wechatpay))
+# 1.[如何使用](如何使用)
 
-## 3. [银联(Unionpay)](https://github.com/Varorbc/ICanPay/wiki/%E9%93%B6%E8%81%94(Unionpay))
-
-# 2.[如何扩展](https://github.com/Varorbc/ICanPay/wiki/%E5%A6%82%E4%BD%95%E6%89%A9%E5%B1%95)
+# 2.[如何扩展](如何扩展)
