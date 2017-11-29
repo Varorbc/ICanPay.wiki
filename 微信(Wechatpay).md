@@ -21,6 +21,24 @@
         });
 ## 2.在Startup中使用ICanPay
         app.UseICanPay();
+## 3.如果在Asp.Net 下就在Application_Start使用ICanPay
+        ICanPayConfig.Register(typeof(Global), a =>
+        {
+            var gateways = new Gateways();
+
+            var merchant = new Merchant
+            {
+                 AppId = "",
+                 NotifyUrl = "",
+                 ReturnUrl = "",
+                 AlipayPublicKey = "",
+                 Privatekey = ""
+             };
+
+           gateways.Add(new AlipayGateway(merchant));
+
+           return gateways;
+        });
 以上就简单的完成了对ICanPay的配置操作
 # 2.支付
 ICanPay支持多种支付方式，下面就来讲解如何使用
